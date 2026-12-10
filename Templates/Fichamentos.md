@@ -1,9 +1,10 @@
 ---
-autor: 
-ano: 
-tipo: 
+autor:
+ano:
+tipo:
 tags: []
-lido: {{date}}
+lido:
+  "{ date }":
 ---
 # {{title}}
 
