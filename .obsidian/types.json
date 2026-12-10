@@ -3,6 +3,8 @@
     "aliases": "aliases",
     "cssclasses": "multitext",
     "tags": "tags",
-    "lido": "date"
+    "lido": "date",
+    "autor": "multitext",
+    "ano": "number"
   }
 }
