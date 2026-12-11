@@ -1,11 +1,11 @@
 ---
-autor: 
-ano: 
-tipo: 
+autor:
+ano:
+projetos:
+tipo:
 tags: []
 lido: "{{date}}"
 ---
-
 # {{title}}
 
 **Síntese:**
