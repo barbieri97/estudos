@@ -1,5 +1,5 @@
 ---
-autor:
+autor(es):
 ano:
 projetos:
 tipo:
