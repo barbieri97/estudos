@@ -16,3 +16,10 @@ Verificar com o Fê se podemos enviar para os pesquisadores somente as palavras 
 - Fez RIAS ou WASI nos utlimos 6 meses (participante.)
 - Se tiver laudo recente, enviar também.
 
+---
+## WORD
+
+RIAS II
+TDE: Acertos erros e tempo
+Bacole: Acertos erros e tempo
+TRPP: 
