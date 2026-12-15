@@ -4,7 +4,7 @@
 
 Enviar um pdf geral de aplicação para os pesquisadores colocarem somente a pontuação bruta.
 
-Irá receber certificado
+Irá receber certificado de 3h de participação nessa pesquisa.
 
 Verificar com o Fê se podemos enviar para os pesquisadores somente as palavras do TDE.
 
