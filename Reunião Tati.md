@@ -4,6 +4,15 @@
 
 Enviar um pdf geral de aplicação para os pesquisadores colocarem somente a pontuação bruta.
 
+Irá receber certificado
+
 Verificar com o Fê se podemos enviar para os pesquisadores somente as palavras do TDE.
 
-- Pedir para o Fê: 70 licenças de correção do RIAS, se tiver as licenças, as pessoas 
+- Pedir para o Fê: 70 licenças de correção do RIAS, se tiver as licenças, as pessoas mandam os brutos e eu corrijo.
+
+- Fazer planilha já para a reunião.
+- QSD e snap devem ter a coluna.
+- Me enviar o laudo do participante.
+- Fez RIAS ou WASI nos utlimos 6 meses (participante.)
+- Se tiver laudo recente, enviar também.
+
