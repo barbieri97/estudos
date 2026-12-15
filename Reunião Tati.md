@@ -25,5 +25,5 @@ Bacole: Acertos erros e tempo
 TRPP:  acertos palavras, pseudopalavras e total.
 Usar o teste constrativo do livro vermelhor.
 
-Colocar o no excel 
+Colocar o no excel a SRS-II e tirar a SNAP
 
