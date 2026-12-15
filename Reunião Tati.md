@@ -8,7 +8,7 @@ Irá receber certificado de 3h de participação nessa pesquisa.
 
 Verificar com o Fê se podemos enviar para os pesquisadores somente as palavras do TDE.
 
-- Pedir para o Fê: 70 licenças de correção do RIAS, se tiver as licenças, as pessoas mandam os brutos e eu corrijo.
+- Pedir para o Fê: 60 licenças de correção do RIAS, se tiver as licenças, as pessoas mandam os brutos e eu corrijo.
 
 - Fazer planilha já para a reunião.
 - QSD e snap devem ter a coluna.
@@ -27,5 +27,7 @@ Usar o teste constrativo do livro vermelhor.
 
 Colocar o no excel a SRS-II e tirar a SNAP
 
-Pra quem participar: já marcar duas reuniões: de treinamento e depois de fundamentação teórica depois. depois vai ter os plantões de duvida.
+Pra quem participar: já marcar duas reuniões: de treinamento e depois de fundamentação teórica depois. depois vai ter os plantões de duvida. 30 minutos de supervisão.
+
+
 
