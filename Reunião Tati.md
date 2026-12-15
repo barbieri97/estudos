@@ -22,4 +22,8 @@ Verificar com o Fê se podemos enviar para os pesquisadores somente as palavras 
 RIAS II
 TDE: Acertos erros e tempo
 Bacole: Acertos erros e tempo
-TRPP: 
+TRPP:  acertos palavras, pseudopalavras e total.
+Usar o teste constrativo do livro vermelhor.
+
+Colocar o no excel 
+
