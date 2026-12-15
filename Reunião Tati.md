@@ -27,3 +27,5 @@ Usar o teste constrativo do livro vermelhor.
 
 Colocar o no excel a SRS-II e tirar a SNAP
 
+Pra quem participar: já marcar duas reuniões: de treinamento e depois de fundamentação teórica depois. depois vai ter os plantões de duvida.
+
