@@ -6,4 +6,4 @@ Enviar um pdf geral de aplicação para os pesquisadores colocarem somente a pon
 
 Verificar com o Fê se podemos enviar para os pesquisadores somente as palavras do TDE.
 
-- Aplica
+- Pedir para o Fê: 70 licenças de correção do RIAS, se tiver as licenças, as pessoas 
