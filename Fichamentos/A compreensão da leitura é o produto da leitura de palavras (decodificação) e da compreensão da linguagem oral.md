@@ -30,6 +30,11 @@ Ainda em uma perspectiva do desenvolvimento, defendem que as habilidades de deco
 
 Assim, com a decodificação atingindo o seu ápice, as habilidades de linguagem ora, como o vocabulário, conhecimento prévio dos temas, literácia, conhecimento da estrutura de texto e etc, vão se refinando e se especializando ao longo de todo o desenvolvimento para uma melhor compreensão leitora.
 
-Um ponto interessante sobre o vocabulário que os autores trazem é uma divisão entre profundidade e amplitude. A primeira, se refere ao quão bem uma pessoa conhece o significado de uma palavra, fugindo do sentido superficial e trazendo mais conhecimento sobre uma única palavra, esta teria maior correlação com a capacidade linguistica por trazer mais significado com um. A segunda retrata a quantidade de palavras que a pessoa conhece, sem necessáriamente
+Um ponto interessante sobre o vocabulário que os autores trazem é uma divisão entre profundidade e amplitude. A primeira, se refere ao quão bem uma pessoa conhece o significado de uma palavra, fugindo do sentido superficial e trazendo mais conhecimento sobre uma única palavra, esta teria maior correlação com a capacidade linguística por trazer mais significado e compreensão com uma única palavra. A segunda retrata a quantidade de palavras que a pessoa conhece, sem, necessariamente, aprofundar nesse conhecimento e estaria mais relacionada a decodificação, pois é mais fácil reconhecer palavras já conhecidas.
+
+Por ultimo, os autores fazem uma comparação entre a linguagem escrita e a linguagem falada, levantando 5 pontos nas quais elas diferem:
+
+1. A falta dos aspectos não verbais da linguagem e a falta da adaptação do locutor para a melhor comprensão do seu interlocutor.
+2. A linguagem falada apresenta informações prosódicas, as quais facilitam a compreensão.
 
 **O que eu penso:**
