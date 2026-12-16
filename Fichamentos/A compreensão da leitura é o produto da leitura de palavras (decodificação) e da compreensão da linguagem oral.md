@@ -40,4 +40,6 @@ Em seguida, autores fazem uma comparação entre a linguagem escrita e a linguag
 4. Na linguagem escrita, o escritor e o leitor, não dividem o mesmo contexto, ou seja, há um trabalho extra do leitor em criar esse contexto com as informações que lhe é apresentada.
 5. A linguagem escrita é mais densa, com mais informações por palavras e por tempo de leitura. Em contrapartida, a falada tem mais pausas e intervalos, produtos da mente do falante.
 
+E pro último, os autores fazem uma reflexão entre "aprender a ler" e "ler para aprender", apontando que as dificuldades em CL podem aparecer somente nos anos escolares mais avançados, quando os textos são mais exigentes e se espera que o leitor consiga tirar algum aprendizado da leitura, já que nos primeiros anos, os textos são mais permissivos e focados no desenvolvimento das habilidades de lei
+
 **O que eu penso:**
