@@ -36,5 +36,8 @@ Por ultimo, os autores fazem uma comparação entre a linguagem escrita e a ling
 
 1. A falta dos aspectos não verbais da linguagem e a falta da adaptação do locutor para a melhor comprensão do seu interlocutor.
 2. A linguagem falada apresenta informações prosódicas, as quais facilitam a compreensão.
+3. A linguagem escrita é mais densa, com mais informações por palavras e por tempo de leitura. Em contrapartida, a falada tem mais pausas, intervalos e linguagem mais acessível, com palavras mais simples e estruturas de frases menos complexas.
+4. Na linguagem escrita, o escritor e o leitor, não dividem o mesmo contexto, ou seja, há um trabalho extra do leitor em criar esse contexto com as informações que lhe é apresentada.
+5. 
 
 **O que eu penso:**
