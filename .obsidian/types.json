@@ -6,6 +6,7 @@
     "lido": "date",
     "autor": "multitext",
     "ano": "number",
-    "projetos": "multitext"
+    "projetos": "multitext",
+    "autor(es)": "multitext"
   }
 }
