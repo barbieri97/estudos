@@ -4,6 +4,7 @@ autor(es):
   - Cain, k.
   - Elbro, C.
 ano: 2017
+obra: "Compreensão de leitura: teoria e prática - cap. 1."
 projetos:
   - mestrado
 tipo: capitulo de livro
@@ -27,6 +28,8 @@ Através destes achados, defendem que o ensino da leitura pelo método da palavr
 
 Ainda em uma perspectiva do desenvolvimento, defendem que as habilidades de decodificação vão se tornando cada vez mais automáticas e fluidas na leitura, demandando cada vez menos recursos cognitivos para ser realizada. Essa perspectiva dialoga com outras teorias da decodificação, as quais afirmam que dentre as vias de decodificação, a via lexical, ou seja, o reconhecimento automático de palavras, é mais eficiente comparadas as vias fonológicas e logográficas.
 
-Assim, com a decodificação atingindo o seu a
+Assim, com a decodificação atingindo o seu ápice, as habilidades de linguagem ora, como o vocabulário, conhecimento prévio dos temas, literácia, conhecimento da estrutura de texto e etc, vão se refinando e se especializando ao longo de todo o desenvolvimento para uma melhor compreensão leitora.
+
+Um ponto interessante sobre o vocabulário que os autores trazem é uma divis
 
 **O que eu penso:**
