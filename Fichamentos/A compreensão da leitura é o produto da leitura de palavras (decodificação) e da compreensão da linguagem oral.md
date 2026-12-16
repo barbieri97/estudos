@@ -25,6 +25,8 @@ Continuam a explicação trazendo uma perspectiva do desenvolvimento da CL, afir
 
 Através destes achados, defendem que o ensino da leitura pelo método da palavra inteira, pode não ser eficiente para os aprendizes, justamente por não auxiliar diretamente na habilidade básica de decodificação. Sendo, assim, o método fônico, mais adaptado para ensinar as crianças nos primeiros anos escolares.
 
+Ainda em uma perspectiva do desenvolvimento, defendem que as habilidades de decodificação vão se tornando cada vez mais automáticas e fluidas na leitura, demandando cada vez menos recursos cognitivos para ser realizada. Essa perspectiva dialoga com outras teorias da decodificação, as quais afirmam que dentre as vias de decodificação, a via lexical, ou seja, o reconhecimento automático de palavras, é mais eficiente comparadas as vias fonológicas e logográficas.
 
+Assim, com a decodificação atingindo o seu a
 
 **O que eu penso:**
