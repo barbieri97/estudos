@@ -1,3 +1,4 @@
 {
-  "folder": "Dailies"
+  "folder": "Dailies",
+  "template": "Templates/Daily.md"
 }
