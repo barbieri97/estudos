@@ -21,6 +21,8 @@ $$
 D \times L = CL
 $$
 
-Continuam a explicação trazendo uma perspectiva do desenvolvimento da CL 
+Continuam a explicação trazendo uma perspectiva do desenvolvimento da CL, afirmando que a decodificação representa quase que majoritariamente a variação na CL de crianças nos primeiros anos escolares. Justificam esse valor atribuído a decodificação pelo fato de, nos primeiros anos escolares, as crianças apresentarem baixa variação de suas capacidades linguísticas e uma alta variabilidade nas habilidades de decodificação.
+
+Conforme o desenvolvimento das habilidades de decodificação, as habilidades de linguagem oral começa
 
 **O que eu penso:**
