@@ -1,4 +1,5 @@
 {
   "folder": "Dailies",
-  "template": "Templates/Daily.md"
+  "template": "Templates/Daily.md",
+  "format": "YYYY/MM/YYYY-MM-DD"
 }
