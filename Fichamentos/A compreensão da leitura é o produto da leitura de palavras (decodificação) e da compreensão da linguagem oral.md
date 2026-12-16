@@ -30,6 +30,6 @@ Ainda em uma perspectiva do desenvolvimento, defendem que as habilidades de deco
 
 Assim, com a decodificação atingindo o seu ápice, as habilidades de linguagem ora, como o vocabulário, conhecimento prévio dos temas, literácia, conhecimento da estrutura de texto e etc, vão se refinando e se especializando ao longo de todo o desenvolvimento para uma melhor compreensão leitora.
 
-Um ponto interessante sobre o vocabulário que os autores trazem é uma divis
+Um ponto interessante sobre o vocabulário que os autores trazem é uma divisão entre profundidade e amplitude. A primeira, se refere ao quão bem uma pessoa conhece o significado de uma palavra, fugindo do sentido superficial e trazendo mais conhecimento sobre uma única palavra, esta teria maior correlação com a capacidade linguistica por trazer mais significado com um. A segunda retrata a quantidade de palavras que a pessoa conhece, sem necessáriamente
 
 **O que eu penso:**
