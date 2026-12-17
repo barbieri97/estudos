@@ -63,4 +63,8 @@ As inferências são parte fundamental da compreensão leitora, pois o texto nem
 
 "Carla se lembrou que hoje era aniversário de seu primo. Ela pensou, será que ele gostaria de ganhar um carrinho da hotwheels? Balançou o seu cofrinho e nenhum barulho foi feito, o que a fez ficar triste."
 
-Quantas inferências é preciso ser feito para compreendermos esse simples texto? A primeira e mais simples, é compreender a quem se refere quando dizemos
+Quantas inferências é preciso ser feito para compreendermos esse simples texto? A primeira e mais simples, é compreender a quem se refere quando dizemos "ela" e "ele" o que pode ser claro para leitores competentes, mas que exigem mais de leitora inexperientes ou que tenham dificuldade.
+
+Outras inferências automáticas que fazemos é o nosso costume cultural de se presentear alguém em seu aniversário, o que pode não ser claro para alguém de outra cultura ou para alguém com dificuldades em fazer inferências durante a leitura.
+
+Outra inferência a ser feita no texto é que nos cofrinhos, geralmente de porcelana, plásticos ou metais, guardamos moedas e notas de dinheiro e que ao sacudir e não fazer nenhum barulho há duas possibilidades: uma que o cofrinho está cheio de notas ou que está vazio. O
