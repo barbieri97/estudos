@@ -50,8 +50,13 @@ Além da compreensão da própria frase por si ser importante, a relação entre
 
 Por exemplo as duas orações: "o menino estava atrasado. Ele pegou o ônibus", podem construir diversos significados a depender da conexões que usamos:
 
-- O menino estava atrasa
+- O menino estava atrasado e por isso pegou o ônibus
+- O menino estava atrasado pois pegou o ônibus.
+- O menino estava atrasado apesar de pegar o ônibus.
+- O menino estava atraso e mesmo assim pegou o ônibus.
+
+Estas relações de conexões, podem apresentar também um desafio na compreensão de leitores menos competentes, pois na construção de sua representação mental, pode estabelecer relações equivocadas entre as orações.
 
 ## Inferências
 
-As inferências são parte fundamental da compreensão leitora, pois o texto não é 
+As inferências são parte fundamental da compreensão leitora, pois o texto nem sempre deixará claro as
