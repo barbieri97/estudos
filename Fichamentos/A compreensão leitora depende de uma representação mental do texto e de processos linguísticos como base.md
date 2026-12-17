@@ -18,3 +18,8 @@ lido: 2026-12-16
 
 **Síntese:**
 
+Os autores nesse capitulo, aprofundam os temas sobre a relevância da linguagem na compreensão leitora.
+
+Afirmam que o que os leitores recordam de um texto, não é o texto literal, mas sim uma representação que carrega a significação do conteúdo da frase. Ou seja, a forma escrita é como se fosse a embalagem de um produto, o leitor se lembra com mais facilidade do produto em si do que a embalagem em que ela foi entregue.
+
+A partir desse principio defendem que para a compreensão de um texto, a elaboração de uma representação mental do texto, é o que carrega a compreensão e não 
