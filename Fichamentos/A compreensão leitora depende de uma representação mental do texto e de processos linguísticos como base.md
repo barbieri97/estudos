@@ -79,4 +79,10 @@ Leitores menos competentes, podem apresentar um bom vocabulário, boa compreens�
 
 ## Conhecimento da estrutura do texto
 
-O conhecimento da estrutura do texto é um facilitador da compreensão leitora, pois da uma expectativa do que esperar do texto, antes mesmo de ler. Por exemplo, ao ler um texto narrativo, ou seja, uma história narrativa, já temos uma expectativa de que o texto apresentará uma apresentação dos personagens, desenvolvimento de um problema, resolução pelos personagens desse problema e um final. Por outro lado, um texto expositivo, já esperamos ler sobre as caracteristicas de um 
+O conhecimento da estrutura do texto é um facilitador da compreensão leitora, pois da uma expectativa do que esperar do texto, antes mesmo de ler. Por exemplo, ao ler um texto narrativo, ou seja, uma história narrativa, já temos uma expectativa de que o texto apresentará uma apresentação dos personagens, desenvolvimento de um problema, resolução pelos personagens desse problema e um final. Por outro lado, um texto expositivo, já esperamos ler sobre as características de um objeto em comparação a outro. Em um email, alguma informação pessoal enviada por outra pessoa. Uma notícia...
+
+A falta de literácia, ou seja, conhecimento sobre a linguagem escrita/impressa, como as caracterisitcas de um livro, de um artigo e etc, pode compremeter a compreensão pela dificuldade de compreender como organizar as ideias do texto.
+
+## O papel da memória na leitura
+
+Após os aspectos da linguagem, o autor dedica uma breve descrição sobre o papel da memória na leitura. A principio, descreve sobre a memória de longo prazo e destaca que o papel dela é principalmente na recuperação de
