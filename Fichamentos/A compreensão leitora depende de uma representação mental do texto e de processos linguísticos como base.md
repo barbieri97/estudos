@@ -28,4 +28,6 @@ Trazem, durante o texto, 5 fatores principais da linguagem que permitem a criaç
 
 ## Busca do significado das palavras (acesso lexical)
 
-Relacionado com o vocabulário de cada leitor, os autores defendem que a capacidade de conseguir acessar o significado das palavras lidas é fundamental para uma boa compreensão e funciona como uma das bases para se compreens
+Relacionado com o vocabulário de cada leitor, os autores defendem que a capacidade de conseguir acessar o significado das palavras lidas é fundamental para uma boa compreensão e funciona como uma das bases para se compreender o que se lê.
+
+Afirmam que não é preciso conhecer todas as palavras do texto para extrair significado, podendo se extrair o significado de algumas palavras desconhecidas através do contexto. Contudo, essa capacidade de se extrair o significado pelo contexto é limitada e a tendência é que conforme o numero de palavras desconhecidas aumentam, a compreensão diminui. Isso, talvez explique o motivo de leitores competentes, ao ler um texto de uma area a qual não dominam, podem extrair pouco conhecimento.
