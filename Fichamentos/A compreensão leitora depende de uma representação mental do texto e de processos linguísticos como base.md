@@ -34,4 +34,10 @@ Afirmam que não é preciso conhecer todas as palavras do texto para extrair sig
 
 Retomam também que, a profundidade do vocabulário apresenta grande relação com a compreensão leitora. A profundidade do vocabulário diz o quanto de significado se consegue extrair de um palavra. Dão o exemplo que ao ler um texto sobre animais silvestres, um leitor pode extrair da palavra "ornitorrinco" somente "um animal mamífero que é típico da Austrália"; por outro lado, um leitor com maior profundidade pode extrair que, além do já expostos, o ornitorrinco é "o único mamífero que bota ovos, tem bico semelhante ao de patos e também um dos únicos mamífero venenosos". O segundo leitor, teria mais contextos para extrair significados, mais informações para correlacionar com as informações do texto e consequentemente, maior probabilidade de uma compreensão mais profunda do texto.
 
-Por ultimo, defendem que
+Por ultimo, defendem que a velocidade com que o leitor consegue acessar esse sgnificado pode ser relevante, para fluidez da leitura, ou seja, se um leitor decodifica mais rápido do que consegue buscar o significado da palavra, pode prejudicar sua compreensão.
+
+## Compreensão de frases e suas relações
+
+Neste tópico, os autores elevam a compreensão do nível da palavra e vão para o nível da frase e suas relações.
+
+Demonstram que uma mesma significação, podem ser transmitida por diversas construções. 
