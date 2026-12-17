@@ -44,4 +44,14 @@ Demonstram que uma mesma significação, podem ser transmitida por diversas cons
 
 Defendem que as orações intercaladas, podem apresentar um desafio a mais para a compreensão, até de leitores competentes. Por exemplo: 'O vestido da menina sentada no banco é vermelho' é de fácil compreensão para leitores competentes, pode ser um impeditivo para leitores menos competentes.
 
-Orações com duas ou mais intercalações podem ser um desafio inclusive para leitores competentes, como por exemplo: "A vaca, que o rato que era perseguido pelo cavalo assustou, fugiu do pasto.", exige uma divisão da frase de forma consciente do leitor e de uma sobrecarga cognitiva da leitura, prejudicando assim a compreensão inclusive  
+Orações com duas ou mais intercalações podem ser um desafio inclusive para leitores competentes, como por exemplo: "A vaca, que o rato que era perseguido pelo cavalo assustou, fugiu do pasto.", exige uma divisão da frase de forma consciente do leitor e de uma sobrecarga cognitiva da leitura, prejudicando assim a compreensão inclusive  de bons leitores.
+
+Além da compreensão da própria frase por si ser importante, a relação entre elas é importante na compreensão de um texto.
+
+Por exemplo as duas orações: "o menino estava atrasado. Ele pegou o ônibus", podem construir diversos significados a depender da conexões que usamos:
+
+- O menino estava atrasa
+
+## Inferências
+
+As inferências são parte fundamental da compreensão leitora, pois o texto não é 
