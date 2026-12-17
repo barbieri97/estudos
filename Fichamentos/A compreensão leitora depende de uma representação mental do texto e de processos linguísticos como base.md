@@ -85,4 +85,6 @@ A falta de literácia, ou seja, conhecimento sobre a linguagem escrita/impressa,
 
 ## O papel da memória na leitura
 
-Após os aspectos da linguagem, o autor dedica uma breve descrição sobre o papel da memória na leitura. A principio, descreve sobre a memória de longo prazo e destaca que o papel dela é principalmente na recuperação de
+Após os aspectos da linguagem, o autor dedica uma breve descrição sobre o papel da memória na leitura. A principio, descreve sobre a memória de longo prazo e destaca que o papel dela é principalmente na recuperação de informações prévias como o conhecimento de vocabulário, conhecimento da cultura e etc, fundamentais em muitas etapas de uma compreensão adequada. 
+
+Destaca também o papel da memória de trabalho fonológica, destacando o modelo de baddley, afirmando que o a alça fonológica e o executivo central são os principais processos que permitem a leitura, por permitir a manutenção da decodificação das palavras ao mesmo tempo em que o executivo centrar correlaciona as informações decodificadas com as informações prévias, monitora o conhecimento e permite as inferências.
