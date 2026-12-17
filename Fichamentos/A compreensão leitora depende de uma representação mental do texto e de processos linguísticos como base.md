@@ -44,4 +44,4 @@ Demonstram que uma mesma significação, podem ser transmitida por diversas cons
 
 Defendem que as orações intercaladas, podem apresentar um desafio a mais para a compreensão, até de leitores competentes. Por exemplo: 'O vestido da menina sentada no banco é vermelho' é de fácil compreensão para leitores competentes, pode ser um impeditivo para leitores menos competentes.
 
-Orações com duas ou mais intercalações podem ser um desafio 
+Orações com duas ou mais intercalações podem ser um desafio inclusive para leitores competentes, como por exemplo: "A vaca, que o rato perseguido pelo cavalo assustou, fugiu do pasto."
