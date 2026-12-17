@@ -59,4 +59,8 @@ Estas relações de conexões, podem apresentar também um desafio na compreens�
 
 ## Inferências
 
-As inferências são parte fundamental da compreensão leitora, pois o texto nem sempre deixará claro as
+As inferências são parte fundamental da compreensão leitora, pois o texto nem sempre deixará claro algumas informações. Isso fica especialmente claro quando pessoas lê um texto de uma cultura diferente da dele. Por exemplo:
+
+"Carla se lembrou que hoje era aniversário de seu primo. Ela pensou, será que ele gostaria de ganhar um carrinho da hotwheels? Balançou o seu cofrinho e nenhum barulho foi feito, o que a fez ficar triste."
+
+Quantas inferências é preciso ser feito para compreendermos esse simples texto? A primeira e mais simples, é compreender a quem se refere quando dizemos
