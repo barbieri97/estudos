@@ -67,4 +67,8 @@ Quantas inferências é preciso ser feito para compreendermos esse simples texto
 
 Outras inferências automáticas que fazemos é o nosso costume cultural de se presentear alguém em seu aniversário, o que pode não ser claro para alguém de outra cultura ou para alguém com dificuldades em fazer inferências durante a leitura.
 
-Outra inferência a ser feita no texto é que nos cofrinhos, geralmente de porcelana, plásticos ou metais, guardamos moedas e notas de dinheiro e que ao sacudir e não fazer nenhum barulho há duas possibilidades: uma que o cofrinho está cheio de notas ou que está vazio. O
+Outra inferência a ser feita no texto é que nos cofrinhos, geralmente de porcelana, plásticos ou metais, guardamos moedas e notas de dinheiro e que ao sacudir e não fazer nenhum barulho há duas possibilidades: uma que o cofrinho está cheio de notas ou que está vazio. O fato de a personagem principal ficar triste, nos permite inferir que o cofrinho está vazio. 
+
+Todas essas inferências feitas são fundamentais para compreensão, pois mesmo que o leitor saiba o significado de todas as palavras, compreensão toda a sintaxe das frases e as suas relações, ainda assim um leitor de fora da nossa cultura poderia achar um texto muito difícil de se compreender.
+
+## 
