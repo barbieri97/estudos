@@ -71,4 +71,6 @@ Outra inferência a ser feita no texto é que nos cofrinhos, geralmente de porce
 
 Todas essas inferências feitas são fundamentais para compreensão, pois mesmo que o leitor saiba o significado de todas as palavras, compreensão toda a sintaxe das frases e as suas relações, ainda assim um leitor de fora da nossa cultura poderia achar um texto muito difícil de se compreender.
 
-## 
+## Monitoramento da compreensão
+
+Durante a leitura, leitores competentes, monitoram a todo momento a sua compreensão do texto e aplicam estratégias adequadas quando percebem que a sua compreensão está falhando. Por exemplo, buscam o significado de algumas palavras, fazem a releitura de trechos que não compreenderam, buscam informações faltantes para a criação de suas inferências
