@@ -42,4 +42,6 @@ Neste tópico, os autores elevam a compreensão do nível da palavra e vão para
 
 Demonstram que uma mesma significação, podem ser transmitida por diversas construções. por exemplo: "o jovem foi parado pela policia" e "a policia parou o jovem" acabam construindo o mesmo significado para o leitor, contudo "a policia foi parada pelo jovem" possui um significado totalmente diferente e que um leitor menos competente, pode não compreender essas pequenas alterações no nível da escrita, mas grande mudança no nível da compreensão.
 
-Defendem que as orações intercaladas, podem apresentar um desafio a mais para a compreensão, até de leitores competentes. Por exemplo: 'O vestido da menina sentada no banco é vermelho' é de fácil compreensão 
+Defendem que as orações intercaladas, podem apresentar um desafio a mais para a compreensão, até de leitores competentes. Por exemplo: 'O vestido da menina sentada no banco é vermelho' é de fácil compreensão para leitores competentes, pode ser um impeditivo para leitores menos competentes.
+
+Orações com duas ou mais intercalações podem ser um desafio 
