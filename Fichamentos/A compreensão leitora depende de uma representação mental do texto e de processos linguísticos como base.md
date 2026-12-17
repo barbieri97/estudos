@@ -73,4 +73,6 @@ Todas essas inferências feitas são fundamentais para compreensão, pois mesmo 
 
 ## Monitoramento da compreensão
 
-Durante a leitura, leitores competentes, monitoram a todo momento a sua compreensão do texto e aplicam estratégias adequadas quando percebem que a sua compreensão está falhando. Por exemplo, buscam o significado de algumas palavras, fazem a releitura de trechos que não compreenderam, buscam informações faltantes para a criação de suas inferências
+Durante a leitura, leitores competentes, monitoram a todo momento a sua compreensão do texto e aplicam estratégias adequadas quando percebem que a sua compreensão está falhando. Por exemplo, buscam o significado de algumas palavras, fazem a releitura de trechos que não compreenderam, buscam informações faltantes para a criação de suas inferências e etc. Permitindo que, mesmo quando a compreensão falhe, o leitor tenha conhecimento disso e busque corrigir essa falha. 
+
+Leitores menos competentes, podem apresentar um bom vocabulário, boa compreensão sintática, fazer inferências, mas não monitorar o compreensão, percebendo que não conseguiu compreender um texto somente quando vai responder alguma pergunta ou prova sobre o tema. Assim o desenvolvimento da habilidade de monitoramento da compreensão se faz uma habilidade fundamental na compreensão da leitura, como se fosse um processa paralelo, monitorando se o conhecimento construído está se conectando com o seu conhecimento prévio, com o contexto do te
