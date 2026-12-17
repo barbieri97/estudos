@@ -22,4 +22,10 @@ Os autores nesse capitulo, aprofundam os temas sobre a relevância da linguagem 
 
 Afirmam que o que os leitores recordam de um texto, não é o texto literal, mas sim uma representação que carrega a significação do conteúdo da frase. Ou seja, a forma escrita é como se fosse a embalagem de um produto, o leitor se lembra com mais facilidade do produto em si do que a embalagem em que ela foi entregue.
 
-A partir desse principio defendem que para a compreensão de um texto, a elaboração de uma representação mental do texto, é o que carrega a compreensão e não 
+A partir desse principio defendem que para a compreensão de um texto, a elaboração de uma representação mental do texto, é o que carrega a compreensão e não a lembrança literal do texto.
+
+Trazem, durante o texto, 5 fatores principais da linguagem que permitem a criação destas representações e consequentemente a compreensão leitora (CL).
+
+## Busca do significado das palavras (acesso lexical)
+
+Relacionado com o vocabulário de cada leitor, os autores defendem que a capacidade de conseguir acessar o significado das palavras lidas é fundamental para uma boa compreensão e funciona como uma das bases para se compreens
