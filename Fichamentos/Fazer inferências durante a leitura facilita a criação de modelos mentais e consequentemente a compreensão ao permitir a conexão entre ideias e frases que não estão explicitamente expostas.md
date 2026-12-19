@@ -39,4 +39,10 @@ Nestas orações, a coesão lexical seria a inferência de entender que o cachor
 
 A coesão pronomial, também se refere a uma inferência de coesão local, mas se refere as inferências que permitem trazer significado aos pronomes utilizados no texto. No mesmo exemplo acima, uma inferência pronomial deve ser feita para que se entenda que "Ele" se refere à Pedro.
 
-Outro tipo de inferência é a de coerência global, a qual realiza inferências a nível do discurso/texto. Nesse tipo de inferência é adquirida a compreensão da motivação, causa/consequência, contextos maiores do ambiente e etc. Ou seja, a compreensão geral de um texto, muitas vezes não está diretamente explicita no texto, assim, 
+Outro tipo de inferência é a de coerência global, a qual realiza inferências a nível do discurso/texto. Nesse tipo de inferência é adquirida a compreensão da motivação, causa/consequência, contextos maiores do ambiente e etc. Ou seja, a compreensão geral de um texto, muitas vezes não está diretamente explicita no texto, assim, é necessário que façamos inferências com diversas partes do texto para chegar a uma compreensão global.
+
+Por exemplo, neste trecho:
+
+**"As crianças estavam brincando com as pranchas e construíam um castelo de areia. Quando vento aumentou, pegaram rapidamente as roupas e foram de bicicleta para casa"**
+
+Compreender a motivação das crianças, o motivo de terem que pegar roup
