@@ -25,5 +25,12 @@ Os autores trazem uma divisão sobre os tipos de inferências que podem ser real
 
 Inferência: Lisa quebrou o vaso de flores.
 
-Apesar de esta inferência ser plausível, não contribui para 
-. E aquelas que são importantes e relevantes para a compreensão de um texto.
+Apesar de esta inferência ser plausível, não contribui para a compreensão do texto. Por outro lado, uma inferência que auxilia na compreensão seria:
+
+Inferência: Lisa quebrou o vaso por acidente quando teve um sobressalto causado pelo susto.
+
+As inferências que contribuem diretamente para compreensão do texto são divididos pelos autores pelas inferências de *coesão local* e *coerência global*
+
+As de coesão local são aquelas inferências que ficam a nível da frase ou palavras, podendo ser divididas em coesão lexical, ou seja, aquelas que permitem juntar duas ideias; ex:
+
+**"Pedro ganhou um novo "**
