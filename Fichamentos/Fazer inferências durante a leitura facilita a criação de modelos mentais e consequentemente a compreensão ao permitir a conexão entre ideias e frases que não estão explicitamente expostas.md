@@ -33,4 +33,8 @@ As inferências que contribuem diretamente para compreensão do texto são divid
 
 As de coesão local são aquelas inferências que ficam a nível da frase ou palavras, podendo ser divididas em coesão lexical, ou seja, aquelas que permitem juntar duas ideias; ex:
 
-**"Pedro ganhou um novo "**
+**"Pedro ganhou um novo animalzinho. Ele achou o cachorrinho muito divertido e serelepe."**
+
+Nestas orações, a coesão lexical seria a inferência de entender que o cachorrinho é o novo animalzinho de Pedro, o que não está explicitamente escrito, mas que é relevante para a compreensão.
+
+A coesão pronomial, também se refere a uma inferência de coesão local, mas se refere as inferências que permitem inferir as pessoas a quem 
