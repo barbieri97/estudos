@@ -61,8 +61,10 @@ Muitos autores se apoiam no conhecimento prévio do leitor durante a sua escrita
 
 Porém, os autores destacam que, mesmo crianças com o mesmo conhecimento prévio, podem não ativar eles durante a leitura, podendo prejudicar a criação de inferências. Justificam essa incapacidade de ativar esse conhecimento, não por uma falha no conhecimento, mas sim por uma lentificação no acesso a esse conhecimento, ou seja, a busca por essa informação pode estar lentificada e assim não conseguir compor os processos de compreensão defasando as inferências que dependiam desse conhecimento.
 
+Os autores afirmam que a velocidade de ativação deste conhecimentos previu a competência leitora até crianças de 9 anos e que o apoio com imagens ilustrativas também auxiliou na criação de inferências para crianças desta faixa etária, porém não ofereceu referências sobre estes dados.
+
 ## Padrão de coerência
 
-Por ultimo, os autores trazem que a elaboração de inferências, depende também da expectativa sobre as coerências que o leitor tem sobre a sua leitura. Leitores com maior expectativa faz uma leitura mais atenta e monitorada, buscando falhas na sua compreensão e quando identificada, a busca por inferências ocorre como forma de corrigir essa falha.
+Por ultimo, os autores trazem que a elaboração de inferências, depende também da expectativa sobre as coerências que o leitor tem sobre a sua leitura. Leitores com maior expectativa faz uma leitura mais atenta e monitorada, buscando falhas na sua compreensão e quando identificada, a busca por inferências ocorre como forma de corrigir essa falha. Os leitores com baixa exigência, tendem a não notar as falhas e, por consequência, não realizar novas inferências.
 
-Os leitores com baixa exigência, tendem a não notar as falhas e, por consequência, não 
+Essa expectativa é influenciada, também, sobre as orientações prévias dadas a leitura, ou sob a demanda que levou a leitura. Leitura sob uma demanda de fazer uma prova, ou
