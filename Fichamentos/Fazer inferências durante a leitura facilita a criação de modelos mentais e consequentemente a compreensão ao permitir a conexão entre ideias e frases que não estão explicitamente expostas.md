@@ -45,4 +45,10 @@ Por exemplo, neste trecho:
 
 **"As crianças estavam brincando com as pranchas e construíam um castelo de areia. Quando vento aumentou, pegaram rapidamente as roupas e foram de bicicleta para casa"**
 
-Compreender a motivação das crianças, o motivo de terem que pegar roup
+Compreender a motivação das crianças, o motivo de terem que pegar roupas e fugirem de ventos fortes, dependem de uma compreensão do contexto/ambiente que estavam (em uma praia), e isso não foi dito em nenhum momento do texto, mas sim inferidos pelo leitor.
+
+Para essa competência em inferências, os autores defendem 3 componentes fundamentais: Memória, conhecimento prévio e padrão de coerência.
+
+## Memória
+
+A memória é fundamental na construção da inferência principalmente quando as informações necessárias para construção das inferências não estão em frases subsequentes. Ou seja, a manutenção de uma informação, que mesmo a principio pode não fazer sentido ao leitor, precisa
