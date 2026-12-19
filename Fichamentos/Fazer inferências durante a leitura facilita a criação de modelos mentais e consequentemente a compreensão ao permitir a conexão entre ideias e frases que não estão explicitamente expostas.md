@@ -63,3 +63,6 @@ Porém, os autores destacam que, mesmo crianças com o mesmo conhecimento prévi
 
 ## Padrão de coerência
 
+Por ultimo, os autores trazem que a elaboração de inferências, depende também da expectativa sobre as coerências que o leitor tem sobre a sua leitura. Leitores com maior expectativa faz uma leitura mais atenta e monitorada, buscando falhas na sua compreensão e quando identificada, a busca por inferências ocorre como forma de corrigir essa falha.
+
+Os leitores com baixa exigência, tendem a não notar as falhas e, por consequência, não 
