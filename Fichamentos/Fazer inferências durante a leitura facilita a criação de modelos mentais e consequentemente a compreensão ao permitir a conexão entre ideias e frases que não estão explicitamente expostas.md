@@ -51,4 +51,10 @@ Para essa competência em inferências, os autores defendem 3 componentes fundam
 
 ## Memória
 
-A memória é fundamental na construção da inferência principalmente quando as informações necessárias para construção das inferências não estão em frases subsequentes. Ou seja, a manutenção de uma informação, que mesmo a principio pode não fazer sentido ao leitor, precisa
+A memória é fundamental na construção da inferência principalmente quando as informações necessárias para construção das inferências não estão em frases subsequentes. Ou seja, a manutenção de uma informação, que mesmo a principio pode não fazer sentido ao leitor, será necessária para a composição com uma próxima oração em outro ponto do texto.
+
+De forma geral, a memória se mostrou preditiva da competência leitora de crianças com defasagem na leitura com compreensão. Esse valor preditivo se da ao fato da capacidade básica de se manter informações para conseguir relaciona-las com outras.
+
+## Conhecimento prévio
+
+Muitos autores se apoiam no conhecimento prévio do leitor durante a sua escrita, ou seja, no exemplo anterior, o autor se baseou no conhecimento de que as pessoas já sabiam que na praia as crianças brincavam com pranchas e faziam castelos de areia e por isso não escreveu sobre 
