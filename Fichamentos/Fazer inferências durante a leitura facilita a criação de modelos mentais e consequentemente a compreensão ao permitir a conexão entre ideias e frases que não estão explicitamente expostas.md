@@ -57,4 +57,9 @@ De forma geral, a memória se mostrou preditiva da competência leitora de crian
 
 ## Conhecimento prévio
 
-Muitos autores se apoiam no conhecimento prévio do leitor durante a sua escrita, ou seja, no exemplo anterior, o autor se baseou no conhecimento de que as pessoas já sabiam que na praia as crianças brincavam com pranchas e faziam castelos de areia e por isso não escreveu sobre 
+Muitos autores se apoiam no conhecimento prévio do leitor durante a sua escrita, ou seja, no exemplo anterior, o autor se baseou no conhecimento de que as pessoas já sabiam que na praia as crianças brincavam com pranchas e faziam castelos de areia e por isso não escreveu sobre isso. Contudo, se não houver esse conhecimento prévio, mesmo leitores competentes podem não conseguir compreender o texto.
+
+Porém, os autores destacam que, mesmo crianças com o mesmo conhecimento prévio, podem não ativar eles durante a leitura, podendo prejudicar a criação de inferências. Justificam essa incapacidade de ativar esse conhecimento, não por uma falha no conhecimento, mas sim por uma lentificação no acesso a esse conhecimento, ou seja, a busca por essa informação pode estar lentificada e assim não conseguir compor os processos de compreensão defasando as inferências que dependiam desse conhecimento.
+
+## Padrão de coerência
+
