@@ -10,7 +10,7 @@ projetos:
 tipo: capitulo-de-livro
 tags:
   - compreensao-leitora
-  - vocab
+  - vocabulario
 lido: 2026-12-22
 ---
 # A profundidade de vocabulário e velocidade de acesso lexical se correlacionam mais fortemente com a compreensão leitora do que a amplitude do vocabulário
