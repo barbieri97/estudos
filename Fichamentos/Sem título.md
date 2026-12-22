@@ -12,4 +12,10 @@ A profundidade do vocabulário trata justamente dessa qualidade do conhecimento 
 
 Ilustram essa relação entre profundidade e amplitude como o conhecer pessoas. A maioria das pessoas conhecem diversas pessoas do seu cotidiano, como os vizinhos, pessoas que veem diariamente no trabalho ou nos locais que frequentam e tem algum conhecimento sobre elas, contudo, esse conhecimento é totalmente diferente do conhecimento que tem a respeito de seus melhores amigos, seus parceiros, parentes próximos e etc.
 
-O terceiro nível do vocabulário é o acesso, pois de nada adianta um vocabulário vasto, sendo que, durante uma leitura, esse vocabulário não é acessado 
+O terceiro nível do vocabulário é o acesso, pois de nada adianta um vocabulário vasto, sendo que, durante uma leitura, esse vocabulário não é acessado, ou é acessado de forma lenta, sobrecarregando a carga cognitiva da leitura prejudicando sua fluência e compreensão.
+
+Os autores apresentaram pesquisas demonstrando que a profundidade do vocabulário e a velocidade de acesso se correlacionam mais diretamente com a compreensão leitora do que a amplitude, essa se correlaciona mais com a capacidade de decodificação.
+
+Aprofundando essa relação entre vocabulário e compreensão leitora, os autores trazem 4 formas pelas quais o vocabulário se correlaciona com a compreensão leitora:
+
+1. 
