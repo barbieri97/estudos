@@ -1,0 +1,3 @@
+Foi abordado nesse capítulo a interação entre o vocabulário e a compreensão leitora. Os autores iniciaram a sua linha de raciocínio expondo que essa relação é mutualistica, ou seja, a compreensão melhora quanto maior o vocabulário e o vocabulário melhora quanto maior a compreensão.
+
+A importância do vocabulário para compreensão é mais fácil de se compreender, pois a unidade básica da compreensão é com
