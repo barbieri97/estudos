@@ -7,10 +7,10 @@ ano: 2017
 obra: "Compreensão de leitura: teoria e prática - cap. 1."
 projetos:
   - mestrado
-tipo: capitulo de livro
+tipo: capitulo-de-livro
 tags:
-  - compreensão-leitora
-  - decodificação
+  - compreensao-leitora
+  - decodificacao
   - linguagem-oral
 lido: 2026-12-15
 ---

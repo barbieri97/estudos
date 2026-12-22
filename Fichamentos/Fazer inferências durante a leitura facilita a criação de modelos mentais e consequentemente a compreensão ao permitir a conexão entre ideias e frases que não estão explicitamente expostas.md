@@ -7,10 +7,10 @@ ano: 2017
 obra: "Compreensão de leitura: teoria e prática - cap. 4."
 projetos:
   - mestrado
-tipo: capitulo de livro
+tipo: capitulo-de-livro
 tags:
-  - compreensão-leitora
-  - inferências
+  - compreensao-leitora
+  - inferencias
 lido: 2026-12-19
 ---
 # Fazer inferências durante a leitura facilita a criação de modelos mentais e consequentemente a compreensão ao permitir a conexão entre ideias e frases que não estão explicitamente expostas
