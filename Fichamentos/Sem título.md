@@ -8,4 +8,8 @@ Defendem que o vocabulário não é uma única coisa e que pode ser entendida em
 
 Ao se referirem a amplitude, querem dizer a quantidade de palavras que se conhecem em um nível superficial, ou seja, aquelas palavras que já ouviu-se falar, sabe minimamente como usar mas que não carrega significados mais profundos.
 
-A profundidade do vocabulário trata justamente dessa qualidade do conhecimento que uma única palavra traz. Uma criança com profundidade em vocabulário, consegue além de compreender o seu significado superficial, ativar outros significados que se associam com aquela palavra, trazer exemplos, definições teóricas,  
+A profundidade do vocabulário trata justamente dessa qualidade do conhecimento que uma única palavra traz. Uma criança com profundidade em vocabulário, consegue além de compreender o seu significado superficial, ativar outros significados que se associam com aquela palavra, trazer exemplos, definições teóricas, sinônimos e homônimos.
+
+Ilustram essa relação entre profundidade e amplitude como o conhecer pessoas. A maioria das pessoas conhecem diversas pessoas do seu cotidiano, como os vizinhos, pessoas que veem diariamente no trabalho ou nos locais que frequentam e tem algum conhecimento sobre elas, contudo, esse conhecimento é totalmente diferente do conhecimento que tem a respeito de seus melhores amigos, seus parceiros, parentes próximos e etc.
+
+O terceiro nível do vocabulário é o acesso, pois de nada adianta um vocabulário vasto, sendo que, durante uma leitura, esse vocabulário não é acessado 
