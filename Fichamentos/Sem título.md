@@ -18,4 +18,5 @@ Os autores apresentaram pesquisas demonstrando que a profundidade do vocabulári
 
 Aprofundando essa relação entre vocabulário e compreensão leitora, os autores trazem 4 formas pelas quais o vocabulário se correlaciona com a compreensão leitora:
 
-1. 
+1. Uma compreensão deficitária limita a aquisição e aprofundamento do vocabulário, ou seja, a leitura de crianças com dificuldade em compreensão, pode ser menos proveitosa para a aquisição de vocabulário, levando a uma resistência a leitura por não conseguir extrair nada de valor da leitura.
+2. Uma amplitu
