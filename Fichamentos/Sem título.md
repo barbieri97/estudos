@@ -4,4 +4,8 @@ A importância do vocabulário para compreensão é mais fácil de se compreende
 
 Chamam de "fenômeno Mateus" o fato de "quanto mais rico, mais fácil de se ficar mais rico ainda" e extrapolam o mesmo para a leitura, ou seja, quanto mais habilidade em vocabulário e leitura, mais fácil de se melhoras estas habilidades.
 
-Defendem qu
+Defendem que o vocabulário não é uma única coisa e que pode ser entendida em 3 níveis: amplitude, profundidade e acesso.
+
+Ao se referirem a amplitude, querem dizer a quantidade de palavras que se conhecem em um nível superficial, ou seja, aquelas palavras que já ouviu-se falar, sabe minimamente como usar mas que não carrega significados mais profundos.
+
+A profundidade do vocabulário trata justamente dessa qualidade do conhecimento que uma única palavra traz. Uma criança com profundidade em vocabulário, consegue além de compreender o seu significado superficial, ativar outros significados que se associam com aquela palavra, trazer exemplos, definições teóricas,  
