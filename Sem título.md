@@ -4,4 +4,4 @@ Contudo, os autores trazem que a maior contribuição, a nível de frases, para 
 
 Dentre esses laços, descreveram 3: os anafóricos, os de coesão lexical e os conectores.
 
-O anafóricos são as palavras ou trechos que não apresentam significado por eles mesmo, porém, o adquirem através dos seus atencedentes. Os pronomes são o melhor exemplo sobre os laços anafóricos, pois em uma frase na qual apareça somente o pronome
+O anafóricos são as palavras ou trechos que não apresentam significado por eles mesmo, porém, o adquirem através dos seus atecedentes. Os pronomes são o melhor exemplo sobre os laços anafóricos, pois em uma frase na qual apareça somente o pronome será difícil compreender a quem se refere, mas caso haja uma referência anterior, cons
