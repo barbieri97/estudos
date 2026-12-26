@@ -10,11 +10,20 @@ Ainda sobre os pronomes, aspectos como gênero, numero e demais características
 
 Além dos pronomes, o chamado elipse, também é considero um conectivo anafórico, principalmente por depender de um contexto anterior para a sua compreensão. Por exemplo: "André não deveria comer mais uma rabanada. Mas ele vai." O ultimo "Mas ele vai" não carrega significado, e depende do contexto anterior para entender a frase completa, que seria: "Mas ele vai comer mais uma rabanada.". Esse tipo de laço é usado principalmente para evitar repetição, mas para compreendedores com dificuldade, eleva a dificuldade do texto.
 
-Os laços de **Coesão lexical**, é entendido também como uma extensão dos laços anafóricos no sentido que ainda dependem de um contexto antecedente para a sua compreensão, mas se diferenciam pelo fato de correlacionarem ideias semânticos do texto. Por exemplo: "O novo animal de estimação de Pedro o deixou feliz. De fato o cachorro tinha um olhar que despertava o afeto". Esse tipo de laço permite entender que o animal de pedro é um cachorro, permitindo inferências. Os autores descrevem alguns tipos de Coesões possíveis:
+Os laços de **Coesão lexical**, é entendido também como uma extensão dos laços anafóricos no sentido que ainda dependem de um contexto antecedente para a sua compreensão, mas se diferenciam pelo fato de correlacionarem ideias semânticos do texto. Por exemplo: "O novo animal de estimação de Pedro o deixou feliz. De fato o cachorro tinha um olhar que despertava o afeto". Esse tipo de laço permite entender que o animal de Pedro é um cachorro, permitindo inferências. Os autores descrevem alguns tipos de Coesões possíveis:
 
 - Todo e parte: "Eles tiraram alguns alimentos para o piquenique. A cidra estava quente."
 - Itens e continente: "O rapaz pediu um suco de laranja. Sua irmã lhe passou a garrafa."
 - Item e categoria mais ampla: "Estavam morrendo de sede e pediram dois chopes grandes. Por sorte as bebidas foram servidas imediatamente."
 - Sinônimos: "Glenn tinha vários blusões nas gavetas. Aos domingos sempre escolhia o pulôver azul listrado"
 
-Os **conectivos**, além de criar laços entre palavras e frases, esclarecem as relações lógicas entre elas. Esse tipo de relação auxilia ainda mais nas 
+Os **conectivos**, além de criar laços entre palavras e frases, esclarecem as relações lógicas entre elas. Esse tipo de relação auxilia ainda mais nas elaborações de inferências permitindo compreender as relações que as frases apresentam, ampliando as possiblidades de interpretação do significado transmitido.
+
+Os autores apresentam 4 tipos de conectivos, divididos pelos tipos de relações que estabelecem:
+
+- Temporal: 
+	- Anterior: antes, anteriormente
+	- Posterior: mais t
+- Causal
+- Contraste
+- Continuidade
