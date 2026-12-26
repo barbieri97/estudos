@@ -1,3 +1,7 @@
 Faz parte da compreensão leitora, também, a compreensão das frases e suas conexões. Neste capítulo, os autores trazem informações que, comparado a outras variáveis da compreensão da linguagem oral, a compreensão/consciência sintática não é uma das principais preditoras, mas que ainda se correlaciona com a CL pelo vai da consciência fonológica, sendo fundamental também para os aspectos do reconhecimento de palavras.
 
-Contudo, os autores trazem que a maior contribuição, a nível de frases, para a compreensão leitora, 
+Contudo, os autores trazem que a maior contribuição, a nível de frases, para a compreensão leitora são os conectores, ou seja, palavras, ou trechos que permitem conectar uma frase a outra e continuar o seu sentido durante a leitura e facilitar a criação de representações/modelos mentais do texto.
+
+Dentre esses conectores, descreveram 3: os anafóricos, os de coesão lexical e os conectores.
+
+O
