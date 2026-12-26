@@ -4,8 +4,10 @@ Contudo, os autores trazem que a maior contribuição, a nível de frases, para 
 
 Dentre esses laços, descreveram 3: os anafóricos, os de coesão lexical e os conectores.
 
-O anafóricos são as palavras ou trechos que não apresentam significado por eles mesmo, porém, o adquirem através dos seus antecedentes. Os pronomes são o melhor exemplo sobre os laços anafóricos, pois em uma frase na qual apareça somente o pronome será difícil compreender a quem se refere, mas caso haja uma referência anterior, conseguirá com maior facilidade recriar a quem se refere.
+O **anafóricos** são as palavras ou trechos que não apresentam significado por eles mesmo, porém, o adquirem através dos seus antecedentes. Os pronomes são o melhor exemplo sobre os laços anafóricos, pois em uma frase na qual apareça somente o pronome será difícil compreender a quem se refere, mas caso haja uma referência anterior, conseguirá com maior facilidade recriar a quem se refere.
 
 Ainda sobre os pronomes, aspectos como gênero, numero e demais características que possam ter, facilita a compreensão, como em um diálogo que tenha um homem e uma mulher, fica mais fácil de compreender a quem o "ele" se refere, o que é mais difícil em casos onde o diálogo é entre dois homens.
 
-Além dos pronomes, o chamado elipse, também é considero um conectivo anafórico, principalmente por depender de um contexto anterior para a sua compreensão. Por exemplo: "André não deveria comer mais uma rabanada. Mas ele vai." O ultimo "Mas ele vai" não carrega significado, e depende do contexto anterior para entender a frase completa, que seria: "Mas ele vai comer m"
+Além dos pronomes, o chamado elipse, também é considero um conectivo anafórico, principalmente por depender de um contexto anterior para a sua compreensão. Por exemplo: "André não deveria comer mais uma rabanada. Mas ele vai." O ultimo "Mas ele vai" não carrega significado, e depende do contexto anterior para entender a frase completa, que seria: "Mas ele vai comer mais uma rabanada.". Esse tipo de laço é usado principalmente para evitar repetição, mas para compreendedores com dificuldade, eleva a dificuldade do texto.
+
+Os laços de **Coesão lexical**, é entendido também como uma extensão dos laços anafóricos no sentido que ainda dependem de um contexto antecedente para a sua compreensão, mas se diferenciam pelo fato de terem 
