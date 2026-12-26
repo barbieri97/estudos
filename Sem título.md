@@ -1,0 +1,1 @@
+Faz parte da compreensão leitora, também, a compreensão das frases e suas conexões. Neste capítulo, os autores trazem informações que, comparado a outras variáveis da compreensão da linguagem oral, a compreensão/consciência sintática não é uma das principais preditoras, mas que ainda se correlaciona com a CL pelo vai da consciência fonológica, sen
