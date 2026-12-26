@@ -10,4 +10,9 @@ Ainda sobre os pronomes, aspectos como gênero, numero e demais características
 
 Além dos pronomes, o chamado elipse, também é considero um conectivo anafórico, principalmente por depender de um contexto anterior para a sua compreensão. Por exemplo: "André não deveria comer mais uma rabanada. Mas ele vai." O ultimo "Mas ele vai" não carrega significado, e depende do contexto anterior para entender a frase completa, que seria: "Mas ele vai comer mais uma rabanada.". Esse tipo de laço é usado principalmente para evitar repetição, mas para compreendedores com dificuldade, eleva a dificuldade do texto.
 
-Os laços de **Coesão lexical**, é entendido também como uma extensão dos laços anafóricos no sentido que ainda dependem de um contexto antecedente para a sua compreensão, mas se diferenciam pelo fato de correl
+Os laços de **Coesão lexical**, é entendido também como uma extensão dos laços anafóricos no sentido que ainda dependem de um contexto antecedente para a sua compreensão, mas se diferenciam pelo fato de correlacionarem ideias semânticos do texto. Por exemplo: "O novo animal de estimação de Pedro o deixou feliz. De fato o cachorro tinha um olhar que despertava o afeto". Esse tipo de laço permite entender que o animal de pedro é um cachorro, permitindo inferências. Os autores descrevem alguns tipos de Coesões possíveis:
+
+- Todo e parte: "Eles tiraram alguns alimentos "
+- Itens e continente
+- Item e categoria mais ampla
+- Sinônimos
