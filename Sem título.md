@@ -17,4 +17,4 @@ Os laços de **Coesão lexical**, é entendido também como uma extensão dos la
 - Item e categoria mais ampla: "Estavam morrendo de sede e pediram dois chopes grandes. Por sorte as bebidas foram servidas imediatamente."
 - Sinônimos: "Glenn tinha vários blusões nas gavetas. Aos domingos sempre escolhia o pulôver azul listrado"
 
-Os conectivos, além de criar laços entre palavras e frases, esclarecem como essa relação 
+Os **conectivos**, além de criar laços entre palavras e frases, esclarecem as relações lógicas entre elas. Esse tipo de relação auxilia ainda mais nas 
