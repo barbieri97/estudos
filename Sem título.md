@@ -12,7 +12,9 @@ Além dos pronomes, o chamado elipse, também é considero um conectivo anafóri
 
 Os laços de **Coesão lexical**, é entendido também como uma extensão dos laços anafóricos no sentido que ainda dependem de um contexto antecedente para a sua compreensão, mas se diferenciam pelo fato de correlacionarem ideias semânticos do texto. Por exemplo: "O novo animal de estimação de Pedro o deixou feliz. De fato o cachorro tinha um olhar que despertava o afeto". Esse tipo de laço permite entender que o animal de pedro é um cachorro, permitindo inferências. Os autores descrevem alguns tipos de Coesões possíveis:
 
-- Todo e parte: "Eles tiraram alguns alimentos "
-- Itens e continente
-- Item e categoria mais ampla
-- Sinônimos
+- Todo e parte: "Eles tiraram alguns alimentos para o piquenique. A cidra estava quente."
+- Itens e continente: "O rapaz pediu um suco de laranja. Sua irmã lhe passou a garrafa."
+- Item e categoria mais ampla: "Estavam morrendo de sede e pediram dois chopes grandes. Por sorte as bebidas foram servidas imediatamente."
+- Sinônimos: "Glenn tinha vários blusões nas gavetas. Aos domingos sempre escolhia o pulôver azul listrado"
+
+Os conectivos, além de criar laços entre palavras e frases, esclarecem como essa relação 
