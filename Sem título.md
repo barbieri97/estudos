@@ -8,4 +8,4 @@ O anafóricos são as palavras ou trechos que não apresentam significado por el
 
 Ainda sobre os pronomes, aspectos como gênero, numero e demais características que possam ter, facilita a compreensão, como em um diálogo que tenha um homem e uma mulher, fica mais fácil de compreender a quem o "ele" se refere, o que é mais difícil em casos onde o diálogo é entre dois homens.
 
-Além dos pronomes, o chamado 
+Além dos pronomes, o chamado elipse, também é considero um conectivo anafórico, principalmente por depender de um contexto anterior para a sua compreensão. Por exemplo: "André não deveria comer mais uma rabanada. Mas ele vai." O ultimo "Mas ele vai" não carrega significado, e depende do contexto anterior para entender a frase completa, que seria: "Mas ele vai comer m"
