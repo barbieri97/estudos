@@ -10,4 +10,4 @@ Ainda sobre os pronomes, aspectos como gênero, numero e demais características
 
 Além dos pronomes, o chamado elipse, também é considero um conectivo anafórico, principalmente por depender de um contexto anterior para a sua compreensão. Por exemplo: "André não deveria comer mais uma rabanada. Mas ele vai." O ultimo "Mas ele vai" não carrega significado, e depende do contexto anterior para entender a frase completa, que seria: "Mas ele vai comer mais uma rabanada.". Esse tipo de laço é usado principalmente para evitar repetição, mas para compreendedores com dificuldade, eleva a dificuldade do texto.
 
-Os laços de **Coesão lexical**, é entendido também como uma extensão dos laços anafóricos no sentido que ainda dependem de um contexto antecedente para a sua compreensão, mas se diferenciam pelo fato de terem 
+Os laços de **Coesão lexical**, é entendido também como uma extensão dos laços anafóricos no sentido que ainda dependem de um contexto antecedente para a sua compreensão, mas se diferenciam pelo fato de correl
