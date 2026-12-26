@@ -31,4 +31,5 @@ Os autores apresentam 4 tipos de conectivos, divididos pelos tipos de relações
 	- Opostos: Inversamente, por outro lado
 	- Alternativos: Alternativamente, por outro lado
 - Continuidade
-	- 
+	- Aditivo: em segundo lugar, além disso, ademais.
+
