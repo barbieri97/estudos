@@ -23,7 +23,12 @@ Os autores apresentam 4 tipos de conectivos, divididos pelos tipos de relações
 
 - Temporal: 
 	- Anterior: antes, anteriormente
-	- Posterior: mais t
-- Causal
+	- Posterior: mais tarde, posteriormente
+	- Simultaneidade: durante, enquanto, ao mesmo tempo
+- Causal:
+	- Relação de causa/efeito: porque, consequentemente, portanto, por essa razão.
 - Contraste
+	- Opostos: Inversamente, por outro lado
+	- Alternativos: Alternativamente, por outro lado
 - Continuidade
+	- 
