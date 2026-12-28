@@ -13,4 +13,10 @@ Você vai seguir o plano de ensino que enviei para cada aula. provas, vistas, e 
 
 ## Passo a passo para cada aula
 
-Vai fazer uma pesquisa sobre a literatura
+Vai fazer uma pesquisa sobre a literatura nas bases de dados que tem acesso e encontrar artigos seminais, ou seja, os artigos de mais relevância na área. 
+
+Se puder baixar vai salvar o artigo em "referencias/aula-<nn>". 
+
+De qualquer forma vai salvar o artigo na minha biblioteca do Zotero na pasta index. Antes de fazer isso confira se já não existe esse artigo nesta pasta.
+
+Depois disso, vai conferir
