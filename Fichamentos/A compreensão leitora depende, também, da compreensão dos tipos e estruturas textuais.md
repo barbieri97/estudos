@@ -27,6 +27,7 @@ Sobre este último, explicam que as crianças menores apresentam menor compreens
 As estruturas dos textos expositivos são divididos em 5:
 
 - **Causa e efeito:** Detalhamento de uma ou várias causas e efeito
-- **Comparação e Contraste:**
-- **Descrição:**
-- Sequenciam
+- **Comparação e Contraste:** Apresentam-se dois ou mais itens e discutem-se os aspectos em que são semelhantes e também diferentes.
+- **Descrição:** Um tópico é descrito pela enumeração de várias características e aspectos, bem como por meio de exemplos.
+- **Sequência:** Itens são apresentados em uma ordem geralmente cronológica
+- **Problema e Solução:** 
