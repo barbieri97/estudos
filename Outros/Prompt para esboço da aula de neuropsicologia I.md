@@ -21,3 +21,8 @@ Se puder baixar vai salvar o artigo em "referencias/aula-<nn>".
 
 De qualquer forma vai salvar o artigo na minha biblioteca do Zotero na pasta index. Antes de fazer isso confira se já não existe esse artigo nesta pasta.
 
+Depois disso vai montar uma forma didática de explicar o tema seguindo a linha de raciocínio explicitada no plano de ensino.
+
+Os testes, provavelmente não vai ter acesso, então faça somente um esboço que eu vou aprimorando a cada aula.
+
+## 
