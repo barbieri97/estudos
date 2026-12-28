@@ -17,10 +17,21 @@ Você vai conferir as referencias da ementa já mapeadas e levantar o conteúdo 
 
 Depois disso, vai fazer uma pesquisa sobre a literatura nas bases de dados que tem acesso e encontrar artigos seminais, ou seja, os artigos de mais relevância na área. 
 
-Se puder baixar vai salvar o artigo em "referencias/aula-<nn>". 
+Se puder baixar vai salvar o artigo em "referencias/aula-{{numero da aula}}". 
 
 De qualquer forma vai salvar o artigo na minha biblioteca do Zotero na pasta index. Antes de fazer isso confira se já não existe esse artigo nesta pasta.
 
-Depois disso vai montar uma forma didática de explicar o tema seguindo a linha de raciocínio explicitada no plano de ensino.
+Depois disso vai montar uma forma didática de explicar o tema seguindo a linha de raciocínio explicitada no plano de ensino (use bastantes exemplos cotidianos, esquemas didátic)
 
 Os testes, provavelmente não vai ter acesso, então faça somente um esboço que eu vou aprimorando a cada aula.
+
+## Teste para cada função
+
+Atenção: BPA-2
+Memória: RAVLT
+Funções executivas: FDT
+Percepção: Cubos do WAIS
+Inteligência: WAIS
+
+Não tem problema eu usar o cubos do wais em percepção em uma aula separa, isso foi planejado para pensar na economia de tempo
+
