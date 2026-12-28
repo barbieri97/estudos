@@ -45,3 +45,7 @@ Siga esses casos para a criação dos estudos:
 
 A dinâmica dos estudos de caso serão casos pontuais de avaliação em diversos contextos, com foco somente em cada função (sem pensar em diagnósticos por enquanto), por exemplo: um juiz que quer saber se um idoso ainda possui memória preservada; Uma equipe de cirurgia para descobrir se um paciente possui maior prejuízo na via ventral ou dorsal da percepção; Uma escola que quer saber o perfil atencional de um aluno para adequar o ensino; uma equipe de reabilitação avaliando os recursos executivos de um paciente para planejar as intervenções; um juiz avaliando se um paciente, após AVC, apresenta alterações cognitivas que o impede de tomar conta de seus bens ou se trata somente de uma afasia.
 
+## Execução
+
+De preferência, quero que você lance um agente para cada aula de forma isolada e paralela.
+
