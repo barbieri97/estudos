@@ -39,5 +39,9 @@ Não tem problema eu usar o cubos do wais em percepção em uma aula separa, iss
 
 Você vai criar um estudo de caso para cada função congitiva, irá salvar junto com as referências de cada aula. Não quero que use as vinhetas da aula de neuro II como exemplo, pois não gostei muito do formato dela no semestre passado.
 
-Para esse semestre quero algo tipo: contexto/história de vida -> problema
+Para esse semestre quero algo tipo: contexto/história de vida -> problema (o que aconteceu, quem solicitou e etc) -> dados (resultado do teste que vimos em aula para o aluno corrigir e interpretar: aqui vai somente os dados brutos para os alunos para eles corrigirem com as tabelas normativas). Não precisa de espaço para eles escreverem e nem colocarem o nome, pois entregarei em pdf para eles.
+
+Siga esses casos para a criação dos estudos:
+
+A dinâmica dos estudos de caso serão casos pontuais de avaliação em diversos contextos, com foco somente em cada função (sem pensar em diagnósticos por enquanto), por exemplo: um juiz que quer saber se um idoso ainda possui memória preservada; Uma equipe de cirurgia para descobrir se um paciente possui maior prejuízo na via ventral ou dorsal da percepção; Uma escola que quer saber o perfil atencional de um aluno para adequar o ensino; uma equipe de reabilitação avaliando os recursos executivos de um paciente para planejar as intervenções; um juiz avaliando se um paciente, após AVC, apresenta alterações cognitivas que o impede de tomar conta de seus bens ou se trata somente de uma afasia.
 
