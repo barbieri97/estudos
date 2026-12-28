@@ -13,4 +13,4 @@ Você vai seguir o plano de ensino que enviei para cada aula. provas, vistas, e 
 
 ## Passo a passo para cada aula
 
-Vai fazer uma pesquisa em como 
+Vai fazer uma pesquisa sobre a literatura
