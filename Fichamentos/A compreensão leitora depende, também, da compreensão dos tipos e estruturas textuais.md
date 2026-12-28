@@ -22,4 +22,11 @@ A compreensão leitora depende de diversos variáveis, tanto de reconhecimento d
 
 Distinguem dois tipos principais de textos: os narrativos, aqueles que contam uma história, apresentam um personagem, contexto, conflitos e soluções e tem a perspectiva de um narrador, e os textos expositivos, os quais apresentam diversas estruturas, não tem relações com personagens diretamente e o foco está mais no objeto a ser exposto.
 
-Sobre este último, explicam que as crianças menores apresentam menor compreensão, pois os textos expositivos, tendem a exigir de um compr
+Sobre este último, explicam que as crianças menores apresentam menor compreensão, pois os textos expositivos, tendem a exigir de um compreensão de estrutura mais complexa, exige de mais conhecimento prévio e tende a ter uma vocabulário mais específico. Além disso, discutem que a compreensão da narrativa está mais próxima dos eventos cotidianos do leitor e por isso apresentam maior facilidade em compreende-los.
+
+As estruturas dos textos expositivos são divididos em 5:
+
+- **Causa e efeito:** Detalhamento de uma ou várias causas e efeito
+- **Comparação e Contraste:**
+- **Descrição:**
+- Sequenciam
