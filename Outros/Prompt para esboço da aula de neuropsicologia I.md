@@ -21,7 +21,7 @@ Se puder baixar vai salvar o artigo em "referencias/aula-{{numero da aula}}".
 
 De qualquer forma vai salvar o artigo na minha biblioteca do Zotero na pasta index. Antes de fazer isso confira se já não existe esse artigo nesta pasta.
 
-Depois disso vai montar uma forma didática de explicar o tema seguindo a linha de raciocínio explicitada no plano de ensino (use bastantes exemplos cotidianos, esquemas didátic)
+Depois disso vai montar uma forma didática de explicar o tema seguindo a linha de raciocínio explicitada no plano de ensino (use bastantes exemplos cotidianos, esquemas didáticos visuais, casos famosos da função cognitiva)
 
 Os testes, provavelmente não vai ter acesso, então faça somente um esboço que eu vou aprimorando a cada aula.
 
@@ -34,4 +34,10 @@ Percepção: Cubos do WAIS
 Inteligência: WAIS
 
 Não tem problema eu usar o cubos do wais em percepção em uma aula separa, isso foi planejado para pensar na economia de tempo
+
+## Estudos de caso de cada função cognitiva
+
+Você vai criar um estudo de caso para cada função congitiva, irá salvar junto com as referências de cada aula. Não quero que use as vinhetas da aula de neuro II como exemplo, pois não gostei muito do formato dela no semestre passado.
+
+Para esse semestre quero algo tipo: contexto/história de vida -> problema
 
