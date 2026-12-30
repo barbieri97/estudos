@@ -5,6 +5,7 @@ projetos:
 tipo:
 tags: []
 lido: "{{date}}"
+obra:
 ---
 # {{title}}
 
