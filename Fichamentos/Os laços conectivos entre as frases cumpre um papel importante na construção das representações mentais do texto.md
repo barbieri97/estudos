@@ -4,7 +4,7 @@ autor(es):
   - Cain, k.
   - Elbro, C.
 ano: 2017
-obra: "Compreensão de leitura: teoria e prática - cap. 5."
+obra: "Compreensão de leitura: teoria e prática - cap. 6."
 projetos:
   - mestrado
 tipo: capitulo-de-livro
