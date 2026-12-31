@@ -35,4 +35,4 @@ Comece com um brainstorm, para esclarecer todas as duvidas que possa ter do proj
 4. Como importar as skills na mensagem enviada para a IA e evitar mandar tudo desnecessáriamente e fazer a IA pedir mais infos caso precise, isso de forma automátizada, simulando o que os agentes fazem.
 5. Qual nome dar a esse projeto?
 
-Esse projeto deve ser
+No final, crie um repositório no github com um readme.md completo explicando como fazer funcionar. De preferência, crie um actions para deixar as imagens já disponíveis no local do github para os usuários interessados conseguirem baixar.
