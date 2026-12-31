@@ -32,4 +32,7 @@ Comece com um brainstorm, para esclarecer todas as duvidas que possa ter do proj
 1. qual banco de dados usar? Estou com duvida entre usar um relacional ou um não relacional com base no estilo dos dados que vamos trabalhar.
 2. Qual a stack? Acho que para o frontend, usar nuxt mas o backend fico na duvida se usar o o próprio do nuxt, uma outra stack ou usar o supabase local.
 3. A IA será usada somente para avaliar o texto, ou teria outras funcionalidades? Se tiver, quais? E se tiver, o usuário deverá poder escolher qual modelo da Vercel usar para cada função. Por exemplo: pode ser legal ter um leitor do texto e até mesmo um leitor das avaliações. Ou seja, ter um motor de leitura geral e poder aplicar em diversos textos.
-4. Como impo
+4. Como importar as skills na mensagem enviada para a IA e evitar mandar tudo desnecessáriamente e fazer a IA pedir mais infos caso precise, isso de forma automátizada, simulando o que os agentes fazem.
+5. Qual nome dar a esse projeto?
+
+Esse projeto deve ser
