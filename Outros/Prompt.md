@@ -19,10 +19,17 @@ O dashboard deve ter os filtros, por exemplo, da média das ultimas x avaliaçõ
 
 Os tipos de textos devem ser editáveis e com possibilidades de colocar outros, caso o usuário escreva textos específicas.
 
+Precisa ter uma página com a fundamentação teórica do método utilizado para a forma que você vai avaliar o texto. Antes de fazer isso, quero que julgue a forma de avaliação e se ela está adequada. 
+
+Após isso, você irá escrever um artigo, que será exposto na própria aplicação explicando como funciona a avaliação. Nesse artigo deverá constar as lacunas do método utilizado.
+
+O usuário deverá poder dar instruções personalizadas, e filtrar se aquela instrução vale para todos os tipos de textos, ou se somente para alguns específicos.
+
 Comece com um brainstorm, para esclarecer todas as duvidas que possa ter do projeto.
 
 ## Pontos que precisamos decidir
 
 1. qual banco de dados usar? Estou com duvida entre usar um relacional ou um não relacional com base no estilo dos dados que vamos trabalhar.
 2. Qual a stack? Acho que para o frontend, usar nuxt mas o backend fico na duvida se usar o o próprio do nuxt, uma outra stack ou usar o supabase local.
-3. A IA será usada somente para avaliar o texto, ou teria outras funcionalidades? Se tiver, quais? E se tiver, o usuário deverá poder escolher qual modelo da Vercel usar para cada função. Por exemplo: pode ser legal ter um leitor do texto e até mesmo um leitor das avaliações.
+3. A IA será usada somente para avaliar o texto, ou teria outras funcionalidades? Se tiver, quais? E se tiver, o usuário deverá poder escolher qual modelo da Vercel usar para cada função. Por exemplo: pode ser legal ter um leitor do texto e até mesmo um leitor das avaliações. Ou seja, ter um motor de leitura geral e poder aplicar em diversos textos.
+4. Como impo
