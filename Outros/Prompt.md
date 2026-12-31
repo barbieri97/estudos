@@ -13,4 +13,10 @@ Deve ter cadastro de usuários.
 
 O texto que será avaliado deve vir ou de um doc feito upload ou de colar o texto na area dele.
 
-Além de um texto com a avaliação, quero que 
+Além de um texto com a avaliação, quero que seja mostrado, em uma area editável, onde foram encontrado os erros e com as sugestões, visualmente aparentes, das correções.
+
+O dashboard deve ter os filtros, por exemplo, da média das ultimas x avaliações. E lá constar as métricas do usuário.
+
+Os tipos de textos devem ser editáveis e com possibilidades de colocar outros, caso o usuário escreva textos específicas.
+
+Comece com um brainstorm, para esclarecer todas as duvidas 
